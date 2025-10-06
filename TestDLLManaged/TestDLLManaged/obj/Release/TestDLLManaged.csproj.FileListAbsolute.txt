@@ -1,0 +1,6 @@
+C:\Users\Will\Documents\GitHub\DIG4778Lab7\TestDLLManaged\TestDLLManaged\bin\Release\TestDLLManaged.dll
+C:\Users\Will\Documents\GitHub\DIG4778Lab7\TestDLLManaged\TestDLLManaged\bin\Release\TestDLLManaged.pdb
+C:\Users\Will\Documents\GitHub\DIG4778Lab7\TestDLLManaged\TestDLLManaged\obj\Release\TestDLLManaged.csproj.AssemblyReference.cache
+C:\Users\Will\Documents\GitHub\DIG4778Lab7\TestDLLManaged\TestDLLManaged\obj\Release\TestDLLManaged.csproj.CoreCompileInputs.cache
+C:\Users\Will\Documents\GitHub\DIG4778Lab7\TestDLLManaged\TestDLLManaged\obj\Release\TestDLLManaged.dll
+C:\Users\Will\Documents\GitHub\DIG4778Lab7\TestDLLManaged\TestDLLManaged\obj\Release\TestDLLManaged.pdb
